@@ -1,0 +1,105 @@
+<!DOCTYPE html> <html lang="es">
+
+<head>
+
+    <!-- Configuración básica -->
+    <meta charset="utf-8">
+    <meta name="lang" content="es">
+
+    <!-- SEO -->
+    <meta name="description" content="solicita tu presupuesto personalizado"/>
+    <meta name="keywords" content="presupuestos, planes, costes, precios">
+    <meta name="category" content="comercial">
+
+    <!-- Robots -->
+    <meta name="robots" content="NOFOLLOW">
+    <meta name="revisit-after" content="2 days">
+
+    <!-- Autor -->
+    <meta name="Author" content="Roberto Di Giovanni Igartua"/>
+
+    <!-- Título -->
+    <title>Presupuesto</title>
+
+    <!-- Recursos -->
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="../estilos/styles.css">
+
+</head>
+
+<body>
+
+    <header class="header">
+        <!-- Logotipo Nova Hosting -->
+        <img src="imagenes/Logotipos/nhlogocolor.png" alt="Logotipo black de Nova Hosting" class="logo">
+        
+        <!-- Menú -->
+        <nav class="nav">
+            <div class="div_menu">
+                <span class="boton"><a href="productos.html" class="menu_link">Productos</a></span>
+                <span class="boton"><a href="presupuesto.html" class="menu_link">Presupuesto</a></span>
+                <span class="boton"><a href="contacto.html" class="menu_link">Contacto</a></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="presupuesto" class="section section_presupuesto">
+            <h1>Solicita tu Presupuesto</h1>
+            <p>Rellena el siguiente formulario y nuestro equipo se pondrá en contacto contigo con una propuesta personalizada.</p>
+            
+            <!-- Formulario -->
+            <form action="#" method="post" class="formulario">
+
+                <!-- Nombre -->
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required minlength="3" placeholder="Tu nombre">
+
+                <!-- Email -->
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com">
+
+                <!-- Teléfono -->
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono" required pattern="[0-9]{9}" placeholder="123456789">
+
+                <!-- Solicite más información -->
+                <label for="mensaje">Solicite más información:</label>
+                <textarea id="mensaje" name="mensaje" required rows="5" placeholder="Cuéntanos qué necesitas..."></textarea>
+
+                <!-- Política de privacidad -->
+                <div class="privacidad">
+                <input type="checkbox" id="privacidad" name="privacidad" required>
+                <label for="privacidad">Acepto la Política de Privacidad</label>
+                </div>
+
+                <!-- Botón enviar -->
+                <button type="submit" class="btn_enviar">Enviar solicitud</button>
+            </form>
+
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="footer_social">
+            <a href="https://www.youtube.com/?gl=ES&hl=es&app=desktop"><img src="imagenes/logotipos/youtubelogowhite.png" alt="Youtube"></a>
+            <a href="https://facebook.com"><img src="imagenes/logotipos/facebooklogowhite.png" alt="Facebook"></a>
+            <a href="https://x.com/?lang=es"><img src="imagenes/logotipos/xlogowhite.png" alt="X"></a>
+            <a href="https://www.instagram.com/"><img src="imagenes/logotipos/instagramlogowhite.png" alt="Instagram"></a>
+        </div>
+        <p class="footer_direccion">Nova Tower<br>Paseo de la Castellana 259, Planta 123<br>28046 Madrid, España.</p>
+        <small class="footer_legal">
+            <h2>Aviso Legal</h2>
+            <p>Nova Hosting es un sitio web informativo.</p>
+            <p>Los contenidos publicados son propiedad de Nova Hosting.</p>
+            <p>No se permite su reproducción sin autorización.</p>
+            <p>Nova Hosting no se responsabiliza del mal uso del sitio ni de los enlaces externos.</p>
+            <p>Este sitio puede ser modificado o actualizado sin previo aviso.</p>
+            <p>La legislación aplicable es la española.</p>
+        </small>
+    </footer>
+
+</body>
+
+</html>
