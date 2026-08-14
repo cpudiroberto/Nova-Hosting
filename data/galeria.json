@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "titulo": "Centro de Datos Europa",
+        "imagen": "../assets/images/centrosdatoseuropa.png"
+    },
+    {
+        "id": 2,
+        "titulo": "Infraestructura Cloud",
+        "imagen": "../assets/images/infrastructuracloud.png"
+    },
+    {
+        "id": 3,
+        "titulo": "Seguridad Avanzada",
+        "imagen": "../assets/images/seguridadavanzada2.png"
+    },
+    {
+        "id": 4,
+        "titulo": "Servidores Optimizados",
+        "imagen": "../assets/images/servidoresoptimizados.png"
+    }
+]

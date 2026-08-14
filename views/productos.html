@@ -2,7 +2,6 @@
 <html lang="es">
 
 <head>
-    <!-- Metadatos de la página de productos -->
     <meta charset="utf-8">
     <meta name="lang" content="es">
     <meta name="description" content="Galería de productos y servicios">
@@ -14,7 +13,6 @@
 
     <title>Productos</title>
 
-    <!-- Icono y hoja de estilos -->
     <link rel="icon" href="../favicon.ico">
     <link rel="stylesheet" href="../css/styles.css">
 </head>
@@ -24,25 +22,29 @@
     <!-- ========================= HEADER ========================= -->
     <header class="header">
 
-        <!-- Logotipo -->
         <div class="header_logo">
             <a href="../index.html">
-                <img src="../assets/icons/nhlogocolor.png" alt="Logotipo Nova Hosting" class="logo">
+                <img src="../assets/icons/nhlogocolor.png"
+                     alt="Logotipo Nova Hosting"
+                     class="logo">
             </a>
         </div>
 
-        <!-- Frase destacada -->
         <div class="header_frase">
-            <h1><em>Innovación, velocidad y confianza en cada byte.</em></h1>
+            <h1>
+                <a href="../index.html" class="header_slogan">
+                    Bienvenid@<br>a nuestra web
+                </a>
+            </h1>
         </div>
 
-        <!-- Menú de navegación -->
         <nav class="nav header_menu">
             <div class="div_menu">
                 <span class="boton"><a href="../index.html" class="menu_link">Inicio</a></span>
                 <span class="boton"><a href="productos.html" class="menu_link activo">Productos</a></span>
                 <span class="boton"><a href="presupuesto.html" class="menu_link">Presupuesto</a></span>
                 <span class="boton"><a href="contacto.html" class="menu_link">Contacto</a></span>
+                <span class="boton"><a href="galeria.html" class="menu_link">Galería</a></span>
             </div>
         </nav>
 
@@ -51,54 +53,60 @@
     <!-- ========================= CONTENIDO PRINCIPAL ========================= -->
     <main>
 
-        <!-- Sección principal de productos -->
-        <section class="section">
-            <h2>Nuestros Productos</h2>
+        <section class="section" aria-labelledby="productos_titulo">
+            <h2 id="productos_titulo">Nuestros Productos</h2>
             <p>Explora nuestra selección de servicios y soluciones digitales.</p>
 
-            <!-- Galería de productos -->
-            <div class="galeria">
+            <div class="galeria" role="list">
 
                 <!-- Producto 1 -->
                 <div class="item_producto">
-                    <img src="../assets/images/servidordedicado.png" alt="Servidor dedicado" class="img_producto">
+                    <img src="../assets/images/servidordedicado.png"
+                         alt="Servidor dedicado"
+                         class="img_producto"
+                         style="width:260px; height:260px;">
                     <h3>🖥️ Servidor Dedicado</h3>
                     <p>Potencia exclusiva para proyectos exigentes y máximo control.</p>
                 </div>
 
                 <!-- Producto 2 -->
                 <div class="item_producto">
-                    <img src="../assets/images/solucioncloud.png" alt="Solución Cloud" class="img_producto">
+                    <img src="../assets/images/solucioncloud.png"
+                         alt="Solución Cloud"
+                         class="img_producto"
+                         style="width:260px; height:260px;">
                     <h3>☁️ Solución Cloud</h3>
                     <p>Infraestructura flexible y escalable para crecer sin límites.</p>
                 </div>
 
                 <!-- Producto 3 -->
                 <div class="item_producto">
-                    <img src="../assets/images/seguridadavanzada.png" alt="Seguridad Avanzada" class="img_producto">
+                    <img src="../assets/images/seguridadavanzada.png"
+                         alt="Seguridad Avanzada"
+                         class="img_producto"
+                         style="width:260px; height:260px;">
                     <h3>🔐 Seguridad Avanzada</h3>
                     <p>Protección activa contra amenazas para mantener tus datos seguros.</p>
                 </div>
 
                 <!-- Producto 4 -->
                 <div class="item_producto">
-                    <img src="../assets/images/hostingprofesional.png" alt="Hosting Profesional" class="img_producto">
+                    <img src="../assets/images/hostingprofesional.png"
+                         alt="Hosting Profesional"
+                         class="img_producto"
+                         style="width:260px; height:260px;">
                     <h3>⚡ Hosting Profesional</h3>
                     <p>Alojamiento rápido y estable para webs que necesitan rendimiento.</p>
                 </div>
 
                 <!-- Producto 5 -->
                 <div class="item_producto">
-                    <img src="../assets/images/correocorporativo.png" alt="Correo Corporativo" class="img_producto">
+                    <img src="../assets/images/correocorporativo.png"
+                         alt="Correo Corporativo"
+                         class="img_producto"
+                         style="width:260px; height:260px;">
                     <h3>📧 Correo Corporativo</h3>
                     <p>Email profesional con alta seguridad y gestión eficiente.</p>
-                </div>
-
-                <!-- Producto 6 -->
-                <div class="item_producto">
-                    <img src="../assets/images/gestiondominio.png" alt="Gestión de Dominios" class="img_producto">
-                    <h3>🌐 Gestión de Dominios</h3>
-                    <p>Control total de tus dominios con administración sencilla.</p>
                 </div>
 
             </div>
@@ -109,30 +117,35 @@
     <!-- ========================= FOOTER ========================= -->
     <footer class="footer">
 
-        <!-- Redes sociales -->
         <div class="footer_social">
             <a href="https://www.youtube.com/?gl=ES&hl=es&app=desktop">
-                <img src="../assets/icons/youtubelogowhite.png" alt="YouTube">
+                <img src="../assets/icons/youtubelogowhite.png"
+                     alt="YouTube"
+                     style="width:70px; height:70px;">
             </a>
             <a href="https://facebook.com">
-                <img src="../assets/icons/facebooklogowhite.png" alt="Facebook">
+                <img src="../assets/icons/facebooklogowhite.png"
+                     alt="Facebook"
+                     style="width:70px; height:70px;">
             </a>
             <a href="https://x.com/?lang=es">
-                <img src="../assets/icons/xlogowhite.png" alt="X">
+                <img src="../assets/icons/xlogowhite.png"
+                     alt="X"
+                     style="width:70px; height:70px;">
             </a>
             <a href="https://www.instagram.com/">
-                <img src="../assets/icons/instagramlogowhite.png" alt="Instagram">
+                <img src="../assets/icons/instagramlogowhite.png"
+                     alt="Instagram"
+                     style="width:70px; height:70px;">
             </a>
         </div>
 
-        <!-- Dirección física -->
         <p class="footer_direccion">
             Nova Tower<br>
             Paseo de la Castellana 259, Planta 123<br>
             28046 Madrid, España.
         </p>
 
-        <!-- Información legal -->
         <div class="footer_legal">
             <h2>Aviso Legal</h2>
             <p>Nova Hosting es un sitio web informativo.</p>

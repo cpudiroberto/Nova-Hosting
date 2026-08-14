@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "titulo": "Actualización del núcleo de servidores",
+        "descripcion": "Se ha implementado una nueva versión del núcleo que mejora la estabilidad general y reduce los tiempos de respuesta en un 22%.",
+        "categoria": "infraestructura",
+        "fecha": "2026-08-10"
+    },
+    {
+        "id": 2,
+        "titulo": "Optimización del sistema de seguridad",
+        "descripcion": "Nueva capa de protección contra ataques automatizados y análisis inteligente de tráfico sospechoso.",
+        "categoria": "seguridad",
+        "fecha": "2026-08-11"
+    },
+    {
+        "id": 3,
+        "titulo": "Ampliación de la nube europea",
+        "descripcion": "Se han añadido 3 nuevos nodos en Frankfurt y Ámsterdam para mejorar la distribución de carga.",
+        "categoria": "expansión",
+        "fecha": "2026-08-12"
+    },
+    {
+        "id": 4,
+        "titulo": "Mantenimiento programado",
+        "descripcion": "El día 18 de agosto se realizará un mantenimiento preventivo en los servidores dedicados. No se esperan interrupciones.",
+        "categoria": "mantenimiento",
+        "fecha": "2026-08-13"
+    },
+    {
+        "id": 5,
+        "titulo": "Nueva función: Monitorización en tiempo real",
+        "descripcion": "Los usuarios podrán visualizar métricas de rendimiento en tiempo real desde su panel de control.",
+        "categoria": "funcionalidad",
+        "fecha": "2026-08-14"
+    }
+]

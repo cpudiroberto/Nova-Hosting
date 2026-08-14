@@ -1,6 +1,20 @@
 /* Importación de la fuente principal */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
+/* Variables para unificar colores y sombras (no cambia diseño) */
+:root {
+    --bg-primary: rgb(0, 0, 128);
+    --glass: rgba(0, 64, 255, 0.63);
+    --blue-600: rgb(0, 0, 150);
+    --blue-700: rgb(0, 0, 255);
+    --accent: rgb(0, 128, 255);
+    --highlight: #1b6ca8;
+    --btn-hover: #2C76F2;
+    --muted-date: #9bb8ff;
+    --card-bg: rgba(255,255,255,0.05);
+    --card-bg-2: rgba(255,255,255,0.08);
+}
+
 /* Reset básico y caja uniforme */
 * {
     margin: 0;
@@ -16,7 +30,7 @@ html {
 /* Estructura general del cuerpo */
 body {
     font-family: 'Inter', sans-serif;
-    background: #035BF1;
+    background: var(--bg-primary);
     color: #ffffff;
     line-height: 1.5;
     min-height: 100vh;
@@ -36,22 +50,39 @@ main {
     align-items: center;
     justify-content: space-between;
     padding: 20px 40px;
-    background: rgba(13, 27, 42, 0.9);
+    background: var(--glass);
     backdrop-filter: blur(10px);
-    position: sticky; /* Mantiene el menú arriba al hacer scroll */
+    position: sticky;
     top: 0;
     width: 100%;
     z-index: 1000;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border: 5px solid transparent;
+    box-shadow: 0 0 100px rgba(255, 255, 255, 0.492);
 }
 
 .header_logo {
-    width: 160px;
+    width: 350px;
 }
 
 .logo {
-    width: 160px;
+    width: 350px;
+    height: 156px;
     border-radius: 12px;
+}
+
+/* Nuevo estilo del eslogan */
+.header_slogan {
+    color: #ffffff;
+    text-decoration: none;
+    font-style: italic;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+.header_slogan:hover {
+    color: #ffffff;
+    text-shadow: 0 0 25px #ffffff;
 }
 
 .header_frase {
@@ -68,7 +99,7 @@ main {
 .div_menu {
     display: flex;
     gap: 25px;
-    flex-wrap: wrap; /* permite que los botones bajen sin solaparse */
+    flex-wrap: wrap;
 }
 
 .menu_link {
@@ -81,16 +112,19 @@ main {
     transition: 0.3s ease;
 }
 
+a.menu_link {
+    background: var(--blue-600);
+}
+
 .menu_link:hover {
-    background: #1b6ca8;
-    box-shadow: 0 0 12px #1b6ca8;
+    background: var(--blue-700);
+    box-shadow: 0 0 20px rgb(255, 255, 255);
     transform: translateY(-3px);
 }
 
-/* Estado activo del menú */
 .menu_link.activo {
-    background: #035BF1;
-    box-shadow: 0 0 12px #2C76F2;
+    background: var(--blue-700);
+    box-shadow: 0 0 20px  rgb(255, 255, 255);
     transform: translateY(-3px);
     position: relative;
 }
@@ -103,13 +137,23 @@ main {
     width: 100%;
     height: 0.5px;
     background: #ffffff;
-    border-radius: 6px;
+    border-radius: 5px;
 }
 
 /* ========================= SECCIONES ========================= */
+#map {
+    width: 100%;
+    height: 450px;
+    max-width: 700px;
+    margin: 30px auto;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 128, 255, 0.495);
+    transition: 0.4s ease;
+}
+
 .section {
     padding: 80px 40px;
-    max-width: 1100px;
     margin: auto;
     text-align: center;
 }
@@ -133,6 +177,7 @@ main {
 /* Imágenes principales */
 .img_section {
     width: 100%;
+    height: 550px;
     max-width: 700px;
     margin: 30px auto;
     display: block;
@@ -167,7 +212,6 @@ main {
     box-shadow: 0 0 20px #1b6ca8;
 }
 
-/* Imágenes de productos */
 .img_producto {
     width: 260px;
     height: 260px;
@@ -197,7 +241,7 @@ main {
 /* Botón de envío */
 .btn_enviar {
     padding: 12px;
-    background: #1b6ca8;
+    background: var(--accent);
     border: none;
     border-radius: 8px;
     color: #fff;
@@ -207,7 +251,7 @@ main {
 }
 
 .btn_enviar:hover {
-    background: #2C76F2;
+    background: var(--btn-hover);
 }
 
 /* ========================= FOOTER ========================= */
@@ -224,15 +268,17 @@ main {
     margin-bottom: 20px;
 }
 
+/* Cursor tipo mano en redes sociales */
 .footer_social img {
-    width: 70px;
-    height: 70px;
+    width: 50px;
+    height: 50px;
     transition: 0.3s ease;
+    cursor: pointer;
 }
 
 .footer_social img:hover {
     transform: scale(1.25);
-    filter: drop-shadow(0 0 10px #2C76F2);
+    filter: drop-shadow(0 0 10px var(--btn-hover));
 }
 
 .footer_direccion {
@@ -253,26 +299,295 @@ main {
 /* ========================= RESPONSIVE ========================= */
 @media (max-width: 768px) {
 
-    /* Header en columna */
+    .apartado_grid_2 {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
     .header {
         flex-direction: column;
         gap: 20px;
         text-align: center;
     }
 
-    /* Menú vertical */
     .div_menu {
         flex-direction: column;
-        gap: 25px; /* más separación entre botones */
+        gap: 25px;
     }
 
-    /* Secciones más compactas */
     .section {
         padding: 60px 20px;
     }
 
-    /* Formulario adaptado */
     .formulario {
         width: 90%;
     }
+}
+
+/* APARTADO 1 — Tarjeta destacada con borde animado */
+.apartado_moderno_1 {
+    background: rgba(255,255,255,0.05);
+    padding: 60px 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(255,255,255,0.15);
+    transition: 0.3s ease;
+}
+
+.apartado_moderno_1:hover {
+    box-shadow: 0 0 40px rgba(255,255,255,0.35);
+}
+
+.apartado_img_1 {
+    max-width: 100%;
+    width: auto;
+    height: 600px;
+    gap: 40px;
+    border-radius: 12px;
+}
+
+
+/* APARTADO 2 — Layout dividido */
+.apartado_grid_2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.apartado_img_2 {
+    max-width: 100%;
+    width: auto;
+    height: 600px;
+    border-radius: 12px;
+}
+
+/* APARTADO 3 — Tarjetas en cuadrícula */
+.apartado_grid_3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.apartado_card_3 {
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.apartado_card_3:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px var(--highlight);
+}
+
+.apartado_img_3 {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* =============== APARTADO 4 — JSON dinámico ================ */
+.contenedor_json {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* Tarjeta compacta y moderna */
+.item_json {
+    background: var(--card-bg-2);
+    padding: 18px 22px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 0 15px rgba(255,255,255,0.12);
+    border-left: 4px solid var(--accent);
+    transition: 0.25s ease;
+}
+
+.item_json:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px rgba(255,255,255,0.25);
+}
+
+/* Título más compacto */
+.item_json h3 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+/* Descripción más ligera */
+.item_json p {
+    font-size: 0.95rem;
+    color: #e6e6e6;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+/* Categoría */
+.item_json span {
+    font-size: 0.85rem;
+    color: #cfcfcf;
+}
+
+/* Fecha */
+.item_json small {
+    display: block;
+    margin-top: 6px;
+    font-size: 0.75rem;
+    color: var(--muted-date);
+    opacity: 0.9;
+}
+/* ========================= GALERÍA DINÁMICA ========================= */
+
+.contenedor_galeria {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.item_galeria {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.15);
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.item_galeria:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(255,255,255,0.35);
+}
+
+.item_galeria img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.item_galeria h3 {
+    font-size: 1rem;
+    color: #ffffff;
+}
+
+/* ========================= FORMULARIO PRESUPUESTO ========================= */
+
+/* Contenedor general */
+.form_bloque {
+    background: rgba(255,255,255,0.05);
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255,255,255,0.12);
+    border-left: 4px solid var(--accent);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    transition: 0.3s ease;
+}
+
+.form_bloque:hover {
+    box-shadow: 0 0 35px rgba(255,255,255,0.25);
+}
+
+/* Títulos de cada bloque */
+.form_bloque legend {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Inputs y selects */
+.form_bloque input,
+.form_bloque select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: rgba(255,255,255,0.08);
+    color: #ffffff;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.form_bloque input:focus,
+.form_bloque select:focus {
+    background: rgba(255,255,255,0.15);
+    box-shadow: 0 0 10px var(--accent);
+}
+
+/* Etiquetas */
+.form_bloque label {
+    font-weight: 500;
+    color: #e6e6e6;
+}
+
+/* Extras */
+.form_bloque p {
+    font-weight: 600;
+    margin-top: 10px;
+    color: #ffffff;
+}
+
+/* Total presupuesto */
+.total_presupuesto {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--accent);
+    text-shadow: 0 0 10px rgba(0,128,255,0.5);
+}
+
+/* Botones */
+.btn_enviar {
+    padding: 12px;
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-top: 10px;
+}
+
+.btn_enviar:hover {
+    background: var(--btn-hover);
+    box-shadow: 0 0 15px rgba(255,255,255,0.4);
+}
+
+/* Checkbox de privacidad */
+.privacidad {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.privacidad input {
+    width: auto;
+}
+
+/* Fondo visible para el desplegable de Producto */
+#producto {
+    background: rgba(0, 0, 0, 0.35); /* Fondo oscuro translúcido */
+    color: #ffffff; /* Texto blanco */
+    border: 1px solid rgba(255,255,255,0.25);
+}
+
+/* Opciones internas del select */
+#producto option {
+    background: #001a4d; /* Azul oscuro sólido */
+    color: #ffffff;
 }

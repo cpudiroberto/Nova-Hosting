@@ -14,9 +14,15 @@
 
     <title>Contacto</title>
 
-    <!-- Icono y hoja de estilos -->
+    <!-- Icono, estilos y scripts mapa -->
     <link rel="icon" href="../favicon.ico">
     <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.2.0/dist/leaflet.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.css">
+
+    <script src="https://unpkg.com/leaflet@1.2.0/dist/leaflet.js" defer></script>
+    <script src="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.js" defer></script>
+    <script src="../js/mapa.js" defer></script>
 </head>
 
 <body>
@@ -27,13 +33,21 @@
         <!-- Logotipo -->
         <div class="header_logo">
             <a href="../index.html">
-                <img src="../assets/icons/nhlogocolor.png" alt="Logotipo Nova Hosting" class="logo">
+                <img src="../assets/icons/nhlogocolor.png"
+                     alt="Logotipo Nova Hosting"
+                     class="logo"
+                     width="160"
+                     height="160">
             </a>
         </div>
 
-        <!-- Frase destacada -->
+        <!-- Eslogan actualizado con enlace -->
         <div class="header_frase">
-            <h1><em>Innovación, velocidad y confianza en cada byte.</em></h1>
+            <h1>
+                <a href="../index.html" class="header_slogan">
+                    Bienvenid@<br>a nuestra web
+                </a>
+            </h1>
         </div>
 
         <!-- Menú de navegación -->
@@ -43,6 +57,7 @@
                 <span class="boton"><a href="productos.html" class="menu_link">Productos</a></span>
                 <span class="boton"><a href="presupuesto.html" class="menu_link">Presupuesto</a></span>
                 <span class="boton"><a href="contacto.html" class="menu_link activo">Contacto</a></span>
+                <span class="boton"><a href="galeria.html" class="menu_link">Galería</a></span>
             </div>
         </nav>
 
@@ -52,13 +67,11 @@
     <main>
 
         <!-- Sección principal de contacto -->
-        <section class="section">
-            <h2>Contacta con nosotros</h2>
+        <section class="section" aria-labelledby="contacto_titulo">
+            <h2 id="contacto_titulo">Contacta con nosotros</h2>
 
-            <!-- Imagen del mapa -->
-            <img src="../assets/images/mapacontacto.png"
-                alt="Mapa de ubicación Nova Hosting"
-                class="img_section">
+            <!-- Mapa de ubicación -->
+            <div id="map"></div>
 
             <!-- Bloque de dirección -->
             <div class="contacto_bloque">
@@ -90,16 +103,28 @@
         <!-- Redes sociales -->
         <div class="footer_social">
             <a href="https://www.youtube.com/?gl=ES&hl=es&app=desktop">
-                <img src="../assets/icons/youtubelogowhite.png" alt="YouTube">
+                <img src="../assets/icons/youtubelogowhite.png"
+                     alt="YouTube"
+                     width="70"
+                     height="70">
             </a>
             <a href="https://facebook.com">
-                <img src="../assets/icons/facebooklogowhite.png" alt="Facebook">
+                <img src="../assets/icons/facebooklogowhite.png"
+                     alt="Facebook"
+                     width="70"
+                     height="70">
             </a>
             <a href="https://x.com/?lang=es">
-                <img src="../assets/icons/xlogowhite.png" alt="X">
+                <img src="../assets/icons/xlogowhite.png"
+                     alt="X"
+                     width="70"
+                     height="70">
             </a>
             <a href="https://www.instagram.com/">
-                <img src="../assets/icons/instagramlogowhite.png" alt="Instagram">
+                <img src="../assets/icons/instagramlogowhite.png"
+                     alt="Instagram"
+                     width="70"
+                     height="70">
             </a>
         </div>
 
